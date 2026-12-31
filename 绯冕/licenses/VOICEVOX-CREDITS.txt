@@ -1,0 +1,25 @@
+《绯冕 · Scarlet Crown》DLC「全员娘化整合包」角色语音授权署名清单
+====================================================================
+本扩展包全部 95 段原创台词语音（21 种兵种 × 4 轨 + 10 种野怪娘 + 启用语音）均采用开放授权的 VOICEVOX 开源日语动漫语音合成生成，不含任何第三方商业动漫或游戏录音切片，亦不含机械播音合成语音：
+
+官网：https://voicevox.hiroshiba.jp/
+使用声库署名列表：
+- VOICEVOX:四国めたん
+- VOICEVOX:ずんだもん
+- VOICEVOX:春日部つむぎ
+- VOICEVOX:波音リツ
+- VOICEVOX:雨晴はう
+- VOICEVOX:冥鳴ひまり
+- VOICEVOX:九州そら
+- VOICEVOX:もち子(cv 明日葉よもぎ)
+- VOICEVOX:WhiteCUL
+- VOICEVOX:No.7
+- VOICEVOX:櫻歌ミコ
+- VOICEVOX:小夜/SAYO
+- VOICEVOX:ナースロボ＿タイプＴ
+- VOICEVOX:春歌ナナ
+- VOICEVOX:猫使アル
+- VOICEVOX:猫使ビィ
+- VOICEVOX:中国うさぎ
+- VOICEVOX:あいえるたん
+- VOICEVOX:満別花丸

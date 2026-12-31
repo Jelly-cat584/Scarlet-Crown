@@ -1,0 +1,11 @@
+# Build & test artifacts
+工程源码/.build/
+绯冕/qa6/
+绯冕/存档备份/
+绯冕/march_v6.dat
+*.o
+*.obj
+*.a
+*.tmp
+*.log
+desktop.ini

@@ -1,0 +1,14 @@
+RVO2 Library - crowd motion and reciprocal collision avoidance
+Copyright 2008 University of North Carolina at Chapel Hill
+SPDX-License-Identifier: Apache-2.0
+Upstream: https://github.com/snape/RVO2
+Revision: 9f741bbed308086f835abc9c3d44c612798a9962
+Tree: https://github.com/snape/RVO2/tree/9f741bbed308086f835abc9c3d44c612798a9962/src
+
+Crown Expedition V9 uses the six upstream implementations and corresponding
+headers as a static library, without changes to the upstream .cc and .h files.
+Export.h was generated from Export.h.in with PREFIX=RVO for static linking.
+The documentation-only RVO.h, demonstration programs, and upstream build
+infrastructure are not included. The bundled Apache 2.0 license is in
+LICENSE.txt in the source tree and RVO2-Apache-2.0.txt in the playable package.
+Application code and game artwork are separate from this library.

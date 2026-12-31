@@ -1,0 +1,22 @@
+﻿《绯冕 · Scarlet Crown》背景配乐版权与署名清单 (CC BY 4.0)
+================================================================
+本游戏全部背景音乐均合法选用自 Kevin MacLeod (incompetech.com)，遵循 Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)，支持非商业赛事与合规署名使用：
+
+1.  bgm_lost.mp3     — "Enchanted Valley" by Kevin MacLeod (incompetech.com) [开始界面 / 设置 / 剧情漫画]
+2.  bgm_prep.mp3     — "Folk Round" by Kevin MacLeod (incompetech.com) [备战区 / 远征大地图 / 军营编队]
+3.  bgm_mallow.mp3   — "Windswept" by Kevin MacLeod (incompetech.com) [新手试炼 / 第1关 · 青穗风车村]
+4.  bgm_subtitle.mp3 — "Touching Moments Two - Higher" by Kevin MacLeod (incompetech.com) [第2/4关 · 雾林与矿窟]
+5.  bgm_hanabi.mp3   — "Celtic Impulse" by Kevin MacLeod (incompetech.com) [普通冒险大反击 · 动态高燃切歌]
+6.  bgm_imagine.mp3  — "Crusade" by Kevin MacLeod (incompetech.com) [第3/5/7关 · 史诗幻想战局]
+7.  bgm_angel.mp3    — "Heartbreaking" by Kevin MacLeod (incompetech.com) [第6/8/9关 · 雨雪羁绊与终幕]
+8.  bgm_title.mp3    — "Ascending the Vale" by Kevin MacLeod (incompetech.com) [典藏原声]
+9.  bgm_map.mp3      — "Minstrel Guild" by Kevin MacLeod (incompetech.com) [典藏原声]
+10. bgm_emerald.mp3  — "Heroic Age" by Kevin MacLeod (incompetech.com) [音乐盒掉落 · 翠谷晨风]
+11. bgm_crags.mp3    — "Stoneworld Battle" by Kevin MacLeod (incompetech.com) [音乐盒掉落 · 赤铜峡谷]
+12. bgm_cinder.mp3   — "Clash Defiant" by Kevin MacLeod (incompetech.com) [典藏原声]
+13. bgm_boss.mp3     — "Final Battle of the Dark Wizards" by Kevin MacLeod (incompetech.com) [音乐盒掉落 · 黑塔终焉]
+14. bgm_night.mp3    — "Darkling" by Kevin MacLeod (incompetech.com) [典藏原声]
+15. bgm_ending.mp3   — "Sovereign" by Kevin MacLeod (incompetech.com) [音乐盒掉落 · 归乡王冠]
+
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/

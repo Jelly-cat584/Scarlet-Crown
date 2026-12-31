@@ -1,0 +1,55 @@
+《绯冕 · Scarlet Crown》参赛作品素材与版权清单
+====================================================================
+一、项目结构说明
+1. 绯冕/
+   - 绯冕.exe：基于 C++20 / Win32 / OpenGL 编译的 Windows 64 位独立可执行程序（零外部运行时依赖，解压双击即玩）
+   - 绯冕.ico：原创黑金徽章多分辨率应用图标
+   - assets/：全部游戏运行时美术、音效、配乐与角色语音资源
+   - licenses/：全部第三方开源库与开放授权声库的完整许可文本
+   - 试玩说明.txt：操作指南、特色系统与快捷键说明
+2. 工程源码/
+   - src/：全部游戏 C++20 源代码（渲染管线、UI 系统、大地图与九幕剧情、战旗直拖即时战略模拟、音频调度引擎）
+   - third_party/：第三方开源头文件与静态库源码
+   - tools/：自动化战斗平衡测试、语音混音离线校验测试源码
+   - build.ps1 / crown.rc / crown.ico：一键编译与资源打包脚本
+
+二、第三方开源代码库清单
+1. RVO2 Library（群体互惠速度障碍避障算法）
+   - 协议：Apache License 2.0（详见 绯冕/licenses/RVO2-Apache-2.0.txt 与 RVO2-Origin.txt）
+2. miniaudio（跨平台单头文件音频解码与混音引擎）
+   - 协议：MIT-0 / Public Domain（详见 工程源码/third_party/miniaudio.h）
+3. stb_image（轻量级图像加载库）
+   - 协议：MIT / Public Domain（详见 工程源码/third_party/stb_image.h）
+
+三、美术资产清单（100% 原创奇幻世界观，无知名动漫/影视 IP 侵权）
+1. 主界面、章节战场地形、远征大地图、城池与 UI 图标（assets/art/cg/、assets/art/command/、assets/art/ui/、assets/art/field/）
+   - 由作者定向「黑金典雅」画风，结合 AI 图像工具（Gemini Nano Banana）辅助生成初稿并经人工抠图、裁剪、调色与图集拼装完成。
+2. 看板角色「绯纱」多姿态动态立绘（guide_pose0..3.png）与六话剧情漫画（comic_happy1..6.png）
+   - 原创剧情角色与分镜排版，人工后处理与动画驱动。
+3. DLC「全员娘化整合包」21 位兵种头像（assets/art/command/company_moe.png）
+   - 全新绘制的 21 位统一画风原创奇幻二次元少女角色头像（1792×768，7×3 图集），无任何既有商业动漫 IP 角色。
+
+四、背景音乐清单（全部合法遵循 CC BY 4.0 许可）
+全部 15 首背景配乐均选用自 Kevin MacLeod (incompetech.com)，遵循 Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)，完整曲目对照表见 绯冕/assets/audio/MUSIC_CREDITS.txt：
+- bgm_lost.mp3     : "Enchanted Valley" — Kevin MacLeod
+- bgm_prep.mp3     : "Folk Round" — Kevin MacLeod
+- bgm_mallow.mp3   : "Windswept" — Kevin MacLeod
+- bgm_subtitle.mp3 : "Touching Moments Two - Higher" — Kevin MacLeod
+- bgm_hanabi.mp3   : "Celtic Impulse" — Kevin MacLeod
+- bgm_imagine.mp3  : "Crusade" — Kevin MacLeod
+- bgm_angel.mp3    : "Heartbreaking" — Kevin MacLeod
+- bgm_title.mp3    : "Ascending the Vale" — Kevin MacLeod
+- bgm_map.mp3      : "Minstrel Guild" — Kevin MacLeod
+- bgm_emerald.mp3  : "Heroic Age" — Kevin MacLeod
+- bgm_crags.mp3    : "Stoneworld Battle" — Kevin MacLeod
+- bgm_cinder.mp3   : "Clash Defiant" — Kevin MacLeod
+- bgm_boss.mp3     : "Final Battle of the Dark Wizards" — Kevin MacLeod
+- bgm_night.mp3    : "Darkling" — Kevin MacLeod
+- bgm_ending.mp3   : "Sovereign" — Kevin MacLeod
+
+五、角色语音清单（全部合法遵循 VOICEVOX 开放授权署名规范）
+DLC「全员娘化整合包」全部 95 段原创台词语音（moe_enable.wav、moe_move_0..20.wav、moe_attack_0..20.wav、moe_mine_0..20.wav、moe_hit_0..20.wav、moe_wild_0..9.wav）均使用开源日语语音合成引擎 VOICEVOX (https://voicevox.hiroshiba.jp/) 生成，不含任何商业动漫/游戏录音切片，完整声库署名清单见 绯冕/licenses/VOICEVOX-CREDITS.txt：
+- VOICEVOX:四国めたん / ずんだもん / 春日部つむぎ / 波音リツ / 雨晴はう / 冥鳴ひまり / 九州そら / もち子(cv 明日葉よもぎ) / WhiteCUL / No.7 / 櫻歌ミコ / 小夜/SAYO / ナースロボ＿タイプＴ / 春歌ナナ / 猫使アル / 猫使ビィ / 中国うさぎ / あいえるたん / 満別花丸
+
+六、剧情与文案说明
+九幕战役编年长卷、六话《绯纱手记》剧情漫画及全部势力、地名、兵种典籍文案均为本作品原创奇幻设定，不含第三方商业文学或游戏专有 IP 名词。
